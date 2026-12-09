@@ -1,16 +1,33 @@
-# React + Vite
+# KariyerTakip — Staj & İş Başvuru Takip Panosu (Career CRM)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Staj ve iş başvurularını süreç aşamalarına göre düzenli takip etmeyi sağlayan, tarayıcı `LocalStorage` tabanlı modern ve tamamen Türkçe bir web uygulamasıdır.
 
-Currently, two official plugins are available:
+## Canlı Demo ve Bağlantılar
+- **Canlı Uygulama (Netlify):** [https://kariyer-takip.netlify.app/](https://kariyer-takip.netlify.app/)
+- **GitHub Deposu:** [https://github.com/ALIBERKO/kariyer-takip](https://github.com/ALIBERKO/kariyer-takip)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Ekran Görüntüsü
 
-## React Compiler
+![KariyerTakip Arayüzü](./screenshots/ekran-goruntusu.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Özellikler
+- **Özet İstatistik Kartları:** Toplam başvuru sayısı, aktif mülakat/teknik süreç sayısı, teklif sayısı ve mülakata dönüş oranı (%).
+- **Anlık Arama ve Filtreleme:** Şirket veya pozisyon adına göre arama ve çalışma şekline (*Tümü, Uzaktan, Hibrit, Ofis*) göre filtreleme.
+- **5 Sütunlu Kanban Panosu:** *Başvuruldu*, *Mülakat*, *Teknik Test*, *Teklif* ve *Olumsuz* sütunları arasında sürükle-bırak veya kart üzerindeki kontrollerle hızlı aşama geçişi.
+- **Başvuru Ekleme & Düzenleme Modalı:** Şirket, pozisyon, çalışma şekli, aşama, başvuru/mülakat tarihi ve not yönetimi.
+- **Kalıcı Yerel Veri (`LocalStorage`):** Tüm başvurular `kariyer_takip_v1` anahtarıyla tarayıcıda saklanır; ilk açılışta örnek veriler yüklenir ve tek tıkla sıfırlanabilir.
 
-## Expanding the ESLint configuration
+## Kullanılan Teknolojiler
+- **React** (Vite ile)
+- **Tailwind CSS** (`@tailwindcss/vite`)
+- **Lucide React** (ikonlar)
+- **LocalStorage** (veri kalıcılığı)
+- **Git & GitHub** (sürüm kontrolü)
+- **Netlify** (canlı yayın)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Kurulum ve Çalıştırma
+```bash
+git clone [https://github.com/ALIBERKO/kariyer-takip.git](https://github.com/ALIBERKO/kariyer-takip.git)
+cd kariyer-takip
+npm install
+npm run dev
